@@ -1,0 +1,82 @@
+/* ProfNITT brand colors for the backtest workspace. */
+:root {
+  color-scheme: dark;
+  color: #f7f4f7;
+  background: #100f11;
+  --ink: #f7f4f7;
+  --muted: #b2a9b6;
+  --border: #302830;
+  --edge: #49364a;
+  --sidebar: #151316;
+  --accent: #ff54ad;
+  --soft: #2a1725;
+  --danger: #ff9b9f;
+  --surface: #1a171c;
+  --surface-raised: #211c23;
+}
+
+:focus-visible { outline-color: #ff7bc0; }
+input[type="checkbox"] { accent-color: var(--accent); }
+.positive { color: #a8e8bd; }
+.negative { color: #ff9b9f; }
+
+.sidebar { border-right: 1px solid var(--border); }
+.brand { display: block; width: 100%; padding-inline: 0; margin-bottom: 26px; }
+.brand img { display: block; width: min(146px, 100%); height: auto; object-fit: contain; }
+.sidebar nav button { color: var(--muted); }
+.sidebar nav button:hover, .sidebar nav button[aria-current] {
+  background: #311b2b;
+  border-color: #5e304c;
+  color: #ffd9ed;
+}
+.sidebar nav button[aria-current] svg { color: var(--accent); }
+
+.top, .result-toolbar { background: #151316; border-color: var(--border); }
+.heading h1 { letter-spacing: -.05em; }
+.heading h1 span { color: var(--accent); }
+.card { background: var(--surface); border-color: var(--border); box-shadow: 0 8px 22px #0003; }
+.card-heading, .chart-foot { border-color: var(--border); }
+.button.primary {
+  background: var(--accent);
+  color: #1b0c16;
+  border-color: var(--accent);
+  box-shadow: 0 0 20px #ff439d33;
+}
+.button.primary:hover:not(:disabled) { background: #ff84c5; }
+.button.secondary { color: #f2e4ef; background: var(--surface-raised); border-color: var(--edge); }
+.button.secondary:hover:not(:disabled) { border-color: #a95385; background: #361d30; }
+.dataset, .status { color: #d0c3ce; background: #242026; border-color: var(--border); }
+.status.success { background: #172921; color: #c0eacb; }
+.status.error { background: #331e26; color: #ffb0b8; }
+.status.running { background: #23243a; color: #c8cbff; }
+.status.queued, .status.cancelling { background: #35271e; color: #ffd4a6; }
+
+.result-name i, .metric i { background: #321c2e; color: var(--accent); }
+.segments, .diagnostics > div { background: #211a22; border-color: var(--border); }
+.segments button[aria-pressed="true"], .chart-tabs button[aria-pressed="true"] {
+  background: #3e2337;
+  border-color: #5e3453;
+  color: #ffd7eb;
+}
+label, summary { color: #e5d8e4; }
+input:not([type="checkbox"]), select, textarea { background: #161218; border-color: var(--edge); }
+input::placeholder, textarea::placeholder { color: #a89cac; }
+textarea.code-editor { border-color: #713957; background: #120e15; color: #ffd0e8; }
+textarea.code-editor::placeholder { color: #b6a1b4; }
+.assistant-output { background: #241927; border-color: #55324c; }
+.notice { background: #30231d; border-color: #563a2e; color: #f4ceab; }
+.alert { background: #351d28; border-color: #663349; color: #ffbdc4; }
+th { background: #221d25; color: var(--muted); }
+.toast { background: #46213a; color: #ffe2f0; border: 1px solid #683951; }
+.overlay { background: #080608a6; }
+
+.empty-performance { min-height: 350px; display: grid; place-content: center; gap: .5rem; padding: 24px; text-align: center; }
+.empty-performance svg { margin: 0 auto .25rem; color: var(--accent); }
+.empty-performance p { color: var(--muted); font-size: 12px; }
+.recharts-default-tooltip { background-color: #211824 !important; border-color: #61405b !important; border-radius: 7px; }
+.recharts-tooltip-label { color: #f7f4f7; }
+@media (max-width: 670px) { .empty-performance { min-height: 235px; } }
+
+.assistant-hypothesis textarea { min-height: 124px; resize: vertical; }
+.assistant-count { text-align: right; font-size: 11px; }
+.assistant-progress { padding: 8px; border: 1px solid var(--edge); border-radius: 7px; background: var(--surface-raised); }

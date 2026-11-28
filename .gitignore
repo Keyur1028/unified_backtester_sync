@@ -1,0 +1,32 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+backend/storage/
+backend/data_cache/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Backend data
+backend/data_cache/
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
