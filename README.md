@@ -1,6 +1,4 @@
-# ProfNITT Backtest Lab
 
-A local NIFTY 50 research dashboard. The site loads market prices through Yahoo Finance, runs strategies in the original quantitative engine, and stores completed results in SQLite. The optional research assistant uses Gemini through LangChain.
 
 ## Run on localhost port 3000
 
